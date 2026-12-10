@@ -651,6 +651,61 @@ properties:
             type: string
             description: read counts for the SNPs in csv format
 
+  jumblecnv_run:
+    type: object
+    description: input and output parameters for jumblecnv_run
+    properties:
+      input:
+        type: object
+        description: list of inputs
+        properties:
+          bam:
+            type: string
+            description: bam file
+          bai:
+            type: string
+            description: bam index file
+          vcf:
+            type: string
+            description: vcf file with called germline SNPs for allele ratios and the allelic pass of the segmentation
+      output:
+        type: object
+        description: list of outputs
+        properties:
+          cnv_png:
+            type: string
+            description: visualization of the copy number data
+          cnvkit_bins:
+            type: string
+            description: normalized log2 ratios per bin in CNVkit format
+          cnvkit_segments:
+            type: string
+            description: called CNV segments in CNVkit format
+          cn_variability:
+            type: string
+            description: within-arm copy-number variability, the JumbleHRD model features
+          hrd_csv:
+            type: string
+            description: JumbleHRD probability per assumed tumor DNA fraction and cancer type (Breast, Ovary, Pancreas, Prostate)
+          hrd_png:
+            type: string
+            description: JumbleHRD score curves by cancer type
+          jumble_bins:
+            type: string
+            description: normalized log2 ratios and counts per bin in jumble format
+          manifest:
+            type: string
+            description: JumbleCNV version, inputs and parameters of the run
+          qc_csv:
+            type: string
+            description: cnv qc data
+          seg:
+            type: string
+            description: called CNV segments in SEG format
+          snps:
+            type: string
+            description: allele ratios for the germline SNPs in csv format
+
   manta_config_tn:
     type: object
     description: input and output parameters for manta_config_tn

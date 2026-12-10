@@ -45,6 +45,10 @@ jumble_run:
   container: "docker://hydragenetics/jumble:260310"
   normal_reference: ""
 
+jumblecnv_run:
+  container: "docker://hydragenetics/jumblecnv:0.99.0"
+  normal_reference: ""
+
 manta_config_n:
   container: "docker://hydragenetics/manta:1.6.0"
   extra: ""
