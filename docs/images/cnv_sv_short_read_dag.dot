@@ -20,6 +20,7 @@ digraph snakemake_dag {
     35[label = "jumble_run", color = "0.54 0.6 0.85", style="rounded"];
     36[label = "jumble_cnvkit_call", color = "0.54 0.6 0.85", style="rounded"];
     37[label = "jumble_vcf", color = "0.54 0.6 0.85", style="rounded"];
+    46[label = "jumblecnv_run", color = "0.54 0.6 0.85", style="rounded"];
 	15[label = "svdb_merge", color = "0.05 0.6 0.85", style="rounded"];
 	16[label = "pindel_update_vcf", color = "0.64 0.6 0.85", style="rounded"];
 	17[label = "pindel2vcf", color = "0.04 0.6 0.85", style="rounded"];
