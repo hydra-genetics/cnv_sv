@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.5.0](https://github.com/hydra-genetics/cnv_sv/compare/v3.4.0...v3.5.0) (2026-12-15)
+
+
+### Features
+
+* added jumblecnv which is jumble reworked ([03bbc1a](https://github.com/hydra-genetics/cnv_sv/commit/03bbc1a294b67122c9360f09775034c65c81f51f))
+* added jumblecnv which is jumble reworked ([90c4812](https://github.com/hydra-genetics/cnv_sv/commit/90c4812ce16f05d97248052a7a10d7b6cbdfdc71))
+
 ## [3.4.0](https://github.com/hydra-genetics/cnv_sv/compare/v3.3.0...v3.4.0) (2026-08-24)
 
 
