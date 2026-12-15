@@ -589,6 +589,31 @@ An in-house script that converts the GATK segmentation into a file compatible wi
 
 ---
 
+### [jumblecnv_run](https://github.com/ClinSeq/JumbleCNV)
+JumbleCNV, the successor of Jumble, normalizes and segments log2 copy number ratios against a reference panel of normal
+samples. It also gives the JumbleHRD score, a probability of homologous-recombination deficiency over assumed tumor DNA
+fractions for breast, ovary, pancreas and prostate cancer.
+
+#### :snake: Rule
+
+#SNAKEMAKE_RULE_SOURCE__jumblecnv__jumblecnv_run#
+
+##### :left_right_arrow: input / output files
+
+#SNAKEMAKE_RULE_TABLE__jumblecnv__jumblecnv_run#
+
+#### :wrench: Configuration
+
+##### Software settings (`config.yaml`)
+
+#CONFIGSCHEMA__jumblecnv_run#
+
+##### Resources settings (`resources.yaml`)
+
+#RESOURCESSCHEMA__jumblecnv_run#
+
+---
+
 ## Manta
 
 ### [manta_config_tn](https://github.com/Illumina/manta)
